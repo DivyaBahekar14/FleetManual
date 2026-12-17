@@ -45,11 +45,6 @@ def ask_question(query: UserQuery):
 
     
     except Exception as e:
-
-
-
-
-
         
         return {
             "success": False,
