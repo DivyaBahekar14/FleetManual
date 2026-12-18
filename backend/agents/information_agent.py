@@ -219,5 +219,3 @@ def information_agent(question_or_state):
 
     return response_text
 
-
-
